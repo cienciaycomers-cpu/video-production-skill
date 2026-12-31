@@ -1,0 +1,4 @@
+interface:
+  display_name: "video"
+  short_description: "Prepará y editá videos de negocios"
+  default_prompt: "Usá $produccion-video para preparar o editar un video con material real y control de calidad verificable."
